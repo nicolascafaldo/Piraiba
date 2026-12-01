@@ -1,7 +1,7 @@
 # Privacy Policy for Piraíba
 
 **Effective Date:** November 22, 2026  
-**Developer:** Nicolas H. Cafaldo (`nicolascafaldo@gmail.com`)  
+**Developer:** Nicolas H. Cafaldo (`dev.cafaldo@gmail.com`)  
 **Application ID:** `com.aistudio.wiretrace.kqxmtb`  
 **License:** MIT License
 
@@ -36,4 +36,4 @@ Piraíba is a technical network diagnostics utility intended for users aged 18 a
 ## Contact
 
 For privacy questions or support regarding Piraíba, contact:  
-`nicolascafaldo@gmail.com`
+`dev.cafaldo@gmail.com`
