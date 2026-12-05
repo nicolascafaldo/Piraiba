@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Piraíba</title>
+  <title>Privacy Policy &amp; License — Piraíba</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -41,6 +41,20 @@
       border: 1px solid var(--border);
       border-radius: 14px;
     }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    nav a {
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
     h1 {
       margin-top: 0;
       font-size: 1.85rem;
@@ -68,14 +82,30 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 0.9em;
     }
+    pre.license {
+      white-space: pre-wrap;
+      padding: 1rem 1.15rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: color-mix(in srgb, var(--text) 4%, transparent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86rem;
+      line-height: 1.55;
+      overflow-x: auto;
+    }
     a { color: var(--accent); }
   </style>
 </head>
 <body>
   <main>
-    <h1>Privacy Policy for Piraíba</h1>
+    <nav aria-label="Site navigation">
+      <a href="./index.html">&larr; Piraíba Home</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+
+    <h1>Privacy Policy &amp; License for Piraíba</h1>
     <div class="meta">
-      <p><strong>Effective Date:</strong> November 22, 2026</p>
+      <p><strong>Effective Date:</strong> December 5, 2026</p>
       <p><strong>Developer:</strong> Nicolas H. Cafaldo (<a href="mailto:dev.cafaldo@gmail.com">dev.cafaldo@gmail.com</a>)</p>
       <p><strong>Application ID:</strong> <code>com.aistudio.wiretrace.kqxmtb</code></p>
       <p><strong>License:</strong> MIT License</p>
@@ -153,6 +183,29 @@
       Piraíba is a technical network diagnostics utility intended for users aged 18 and older and is
       not directed at children under 13.
     </p>
+
+    <h2 id="license">Software License (MIT)</h2>
+    <pre class="license">MIT License
+
+Copyright (c) 2026 Nicolas H. Cafaldo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre>
 
     <h2>Contact</h2>
     <p>

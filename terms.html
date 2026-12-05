@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — Piraíba</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #b45309;
+      --border: #e4e4e7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0d10;
+        --surface: #15171c;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+        --accent: #f59e0b;
+        --border: #27272a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    nav a {
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    h1 {
+      margin-top: 0;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin-top: 1.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+    .meta {
+      margin-bottom: 1.5rem;
+      padding: 0.9rem 1rem;
+      border-left: 3px solid var(--accent);
+      background: color-mix(in srgb, var(--accent) 8%, transparent);
+      border-radius: 6px;
+      font-size: 0.94rem;
+    }
+    .meta p { margin: 0.2rem 0; }
+    ul { padding-left: 1.25rem; }
+    li { margin: 0.45rem 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Site navigation">
+      <a href="./index.html">&larr; Piraíba Home</a>
+      <a href="./privacy.html">Privacy Policy &amp; License</a>
+    </nav>
+
+    <h1>Terms of Service for Piraíba</h1>
+    <div class="meta">
+      <p><strong>Effective Date:</strong> December 5, 2026</p>
+      <p><strong>Developer:</strong> Nicolas H. Cafaldo (<a href="mailto:dev.cafaldo@gmail.com">dev.cafaldo@gmail.com</a>)</p>
+      <p><strong>Application ID:</strong> <code>com.aistudio.wiretrace.kqxmtb</code></p>
+      <p><strong>License:</strong> MIT License</p>
+    </div>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>
+      By downloading, installing, accessing, or using <strong>Piraíba</strong> (the "Application"), you
+      agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not
+      install or use the Application.
+    </p>
+
+    <h2>2. Description of the Application</h2>
+    <p>
+      Piraíba is an on-device Android network diagnostics utility for passive packet capture, protocol
+      dissection, stream inspection, alert monitoring, and standard <code>.pcap</code> file import and export:
+    </p>
+    <ul>
+      <li>
+        <strong>Local <code>VpnService</code> Capture:</strong> Creates a local, on-device TUN loopback
+        interface (<code>tun0</code>) to inspect IPv4 TCP, UDP, DNS, HTTP, and TLS traffic without root.
+        Piraíba does <strong>not</strong> operate a remote VPN server and does not provide traffic
+        anonymization or external VPN encryption.
+      </li>
+      <li>
+        <strong>Optional LAN Multicast Listener:</strong> Passively listens for local Wi-Fi
+        multicast/broadcast discovery protocols (mDNS, SSDP, LLMNR, WS-Discovery) when explicitly enabled.
+      </li>
+      <li>
+        <strong>Optional Root Sandbox:</strong> On user-rooted devices only, interfaces with the user's
+        pre-existing <code>su</code> and <code>tcpdump</code> binaries when explicitly initiated by the user.
+      </li>
+    </ul>
+
+    <h2>3. Authorized &amp; Lawful Use Only</h2>
+    <p>
+      You agree to use Piraíba <strong>strictly for lawful network diagnostics, troubleshooting,
+      security research, and educational inspection</strong> on devices and networks that you own or
+      have explicit, documented authorization to monitor.
+    </p>
+    <ul>
+      <li>Do not intercept, inspect, record, or capture communications on any device or network without lawful authority and consent.</li>
+      <li>Do not violate any local, state, federal, or international wiretapping, computer fraud, data protection, or privacy laws.</li>
+      <li>Do not violate any employer, school, ISP, or network acceptable-use policies.</li>
+    </ul>
+
+    <h2>4. Sole User Responsibility &amp; No Developer Liability</h2>
+    <ul>
+      <li>
+        <strong>You Are Solely Responsible:</strong> You assume full legal, ethical, and technical
+        responsibility for how you use Piraíba and for what data you capture, inspect, store, export, or
+        share (including any <code>.pcap</code> files).
+      </li>
+      <li>
+        <strong>No Responsibility for User Actions:</strong> The developer (<strong>Nicolas H. Cafaldo</strong>)
+        has no access to your device or captured data and is <strong>not responsible or liable</strong> for
+        how or what you do with the Application, nor for any consequences resulting from your capture,
+        storage, disclosure, or misuse of network traffic.
+      </li>
+    </ul>
+
+    <h2>5. Device, Network &amp; Root Risks</h2>
+    <ul>
+      <li>
+        Local packet forwarding over Android's <code>VpnService</code> may affect network latency,
+        battery usage, or compatibility with other VPN apps (Android permits only one active VPN at a time).
+      </li>
+      <li>
+        Enabling optional root capture (<code>su</code> + <code>tcpdump</code>) is entirely at your own
+        risk and may affect system stability or warranty on rooted devices. Piraíba does not root devices
+        or bundle/download external binaries.
+      </li>
+    </ul>
+
+    <h2>6. Eligibility</h2>
+    <p>
+      Piraíba is a technical diagnostics tool intended for users aged <strong>18 years or older</strong>
+      and is not directed at children under 13.
+    </p>
+
+    <h2>7. Open-Source License</h2>
+    <p>
+      Piraíba is released under the <strong>MIT License</strong>. Your rights to use, copy, modify,
+      merge, publish, distribute, sublicense, or sell copies of the software are governed by the MIT
+      License included in the repository and published on the
+      <a href="./privacy.html#license">Privacy Policy &amp; License</a> page.
+    </p>
+
+    <h2>8. Disclaimer of Warranties</h2>
+    <p>
+      THE APPLICATION IS PROVIDED <strong>"AS IS"</strong>, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+      IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+      PURPOSE, ACCURACY, AVAILABILITY, AND NON-INFRINGEMENT.
+    </p>
+
+    <h2>9. Limitation of Liability</h2>
+    <p>
+      IN NO EVENT SHALL THE DEVELOPER, AUTHORS, OR COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT, INDIRECT,
+      INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES, OR ANY CLAIM, DAMAGES, OR OTHER
+      LIABILITY—WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE—ARISING FROM, OUT OF, OR IN
+      CONNECTION WITH THE APPLICATION OR YOUR USE OR MISUSE OF THE APPLICATION.
+    </p>
+
+    <h2>10. Privacy</h2>
+    <p>
+      Piraíba operates 100% on-device and collects zero personal data, analytics, or telemetry. Please
+      review the <a href="./privacy.html">Privacy Policy &amp; License</a> for full details.
+    </p>
+
+    <h2>11. Changes to These Terms</h2>
+    <p>
+      These Terms may be updated from time to time. Continued use of the Application after updated Terms
+      are published constitutes acceptance of the revised Terms.
+    </p>
+
+    <h2>12. Contact</h2>
+    <p>
+      Questions regarding these Terms may be directed to
+      <a href="mailto:dev.cafaldo@gmail.com">dev.cafaldo@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>
