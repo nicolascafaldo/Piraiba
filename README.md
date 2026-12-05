@@ -23,5 +23,4 @@ Piraíba operates **100% on-device**. Captured traffic stays in local memory (a 
 
 ## Contact
 
-Developed by Nicolas H. Cafaldo (`dev.cafaldo@gmail.com`)  
-Application ID: `com.aistudio.wiretrace.kqxmtb`
+Developed by Nicolas H. Cafaldo (`dev.cafaldo@gmail.com`) 
