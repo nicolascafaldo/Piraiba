@@ -1,6 +1,6 @@
 # Piraíba
 
-**Piraíba** is a real-time, strictly passive, on-device Android network packet capture, protocol dissector, and `.pcap` analyzer powered by a local `VpnService`—with no root required, no remote VPN servers, no ads, and zero telemetry.
+**Piraíba** (a species of catfish native to the Amazon) is a real-time, strictly passive, on-device Android network packet capture, protocol dissector, and `.pcap` analyzer powered by a local `VpnService`—with no root required, no remote VPN servers, no ads, and zero telemetry.
 
 ## Features
 
